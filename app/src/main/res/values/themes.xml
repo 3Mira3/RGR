@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.RGR" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color - світло-зелений -->
+        <item name="colorPrimary">@color/light_green_primary</item>
+        <item name="colorPrimaryVariant">@color/light_green_primary_variant</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/light_green_secondary</item>
+        <item name="colorSecondaryVariant">@color/light_green_primary_variant</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/light_green_primary_variant</item>
+        <!-- Background -->
+        <item name="android:windowBackground">@color/white</item>
+        <!-- Customize your theme here. -->
+    </style>
+</resources>

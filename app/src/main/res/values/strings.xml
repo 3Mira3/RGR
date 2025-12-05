@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Multiplex Чернігів</string>
+    <string name="home">Зараз у прокаті</string>
+    <string name="upcoming">Незабаром</string>
+    <string name="wishlist">Wishlist</string>
+    <string name="booking">Бронювання</string>
+    <string name="return_tickets">Повернення</string>
+    <string name="formats">Формати</string>
+    <string name="about">Про кінотеатр</string>
+</resources>

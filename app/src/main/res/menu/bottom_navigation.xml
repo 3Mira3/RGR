@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="@string/home" />
+    <item
+        android:id="@+id/upcomingFragment"
+        android:icon="@android:drawable/ic_menu_today"
+        android:title="@string/upcoming" />
+    <item
+        android:id="@+id/wishlistFragment"
+        android:icon="@android:drawable/btn_star"
+        android:title="@string/wishlist" />
+    <item
+        android:id="@+id/bookingFragment"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="@string/booking" />
+    <item
+        android:id="@+id/formatsFragment"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:title="@string/formats" />
+    <item
+        android:id="@+id/aboutFragment"
+        android:icon="@android:drawable/ic_menu_help"
+        android:title="@string/about" />
+</menu>
+

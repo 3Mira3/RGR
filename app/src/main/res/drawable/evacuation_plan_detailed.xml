@@ -1,0 +1,182 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="600dp"
+    android:viewportWidth="400"
+    android:viewportHeight="600">
+    
+    <!-- Фон -->
+    <path
+        android:fillColor="#FFF1F8E9"
+        android:pathData="M0,0h400v600h-400z"/>
+    
+    <!-- Зал №1 -->
+    <path
+        android:fillColor="#FFE8F5E9"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:pathData="M280,40 L360,40 L360,120 L280,120 Z"/>
+    
+    <!-- Зал №2 -->
+    <path
+        android:fillColor="#FFE8F5E9"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:pathData="M200,40 L280,40 L280,120 L200,120 Z"/>
+    
+    <!-- Зал №3 -->
+    <path
+        android:fillColor="#FFE8F5E9"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:pathData="M120,40 L200,40 L200,120 L120,120 Z"/>
+    
+    <!-- Зал №4 -->
+    <path
+        android:fillColor="#FFE8F5E9"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:pathData="M40,40 L120,40 L120,120 L40,120 Z"/>
+    
+    <!-- Зал №5 -->
+    <path
+        android:fillColor="#FFE8F5E9"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:pathData="M120,200 L200,200 L200,280 L120,280 Z"/>
+    
+    <!-- Зал №6 -->
+    <path
+        android:fillColor="#FFE8F5E9"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:pathData="M200,200 L280,200 L280,280 L200,280 Z"/>
+    
+    <!-- Головний коридор (зверху) -->
+    <path
+        android:fillColor="#FFC8E6C9"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="1"
+        android:pathData="M40,140 L360,140 L360,180 L40,180 Z"/>
+    
+    <!-- Коридор між залами -->
+    <path
+        android:fillColor="#FFC8E6C9"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="1"
+        android:pathData="M120,180 L200,180 L200,200 L120,200 Z"/>
+    
+    <!-- Вертикальний коридор (справа) -->
+    <path
+        android:fillColor="#FFC8E6C9"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="1"
+        android:pathData="M360,180 L400,180 L400,400 L360,400 Z"/>
+    
+    <!-- Стрілки евакуації в залах (вліво) -->
+    <path
+        android:fillColor="#FFFF0000"
+        android:pathData="M340,80 L320,80 L330,70 L330,90 Z"/>
+    <path
+        android:fillColor="#FFFF0000"
+        android:pathData="M260,80 L240,80 L250,70 L250,90 Z"/>
+    <path
+        android:fillColor="#FFFF0000"
+        android:pathData="M180,80 L160,80 L170,70 L170,90 Z"/>
+    <path
+        android:fillColor="#FFFF0000"
+        android:pathData="M100,80 L80,80 L90,70 L90,90 Z"/>
+    <path
+        android:fillColor="#FFFF0000"
+        android:pathData="M180,240 L160,240 L170,230 L170,250 Z"/>
+    <path
+        android:fillColor="#FFFF0000"
+        android:pathData="M260,240 L240,240 L250,230 L250,250 Z"/>
+    
+    <!-- Стрілки в коридорах (вниз) -->
+    <path
+        android:fillColor="#FFFF0000"
+        android:pathData="M200,160 L200,180 L190,170 L210,170 Z"/>
+    <path
+        android:fillColor="#FFFF0000"
+        android:pathData="M380,200 L380,220 L370,210 L390,210 Z"/>
+    <path
+        android:fillColor="#FFFF0000"
+        android:pathData="M380,280 L380,300 L370,290 L390,290 Z"/>
+    
+    <!-- Стрілки в головному коридорі (вліво) -->
+    <path
+        android:fillColor="#FFFF0000"
+        android:pathData="M320,160 L300,160 L310,150 L310,170 Z"/>
+    <path
+        android:fillColor="#FFFF0000"
+        android:pathData="M240,160 L220,160 L230,150 L230,170 Z"/>
+    <path
+        android:fillColor="#FFFF0000"
+        android:pathData="M160,160 L140,160 L150,150 L150,170 Z"/>
+    
+    <!-- Вихід (внизу справа) -->
+    <path
+        android:fillColor="#FF4CAF50"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:pathData="M360,400 L400,400 L400,500 L360,500 Z"/>
+    
+    <!-- Напис "ВИХІД" -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M370,430 L390,430 L390,440 L370,440 Z"/>
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M370,445 L390,445 L390,455 L370,455 Z"/>
+    
+    <!-- Підписи залів -->
+    <!-- Зал №1 -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M290,70 L295,70 L295,75 L290,75 Z"/>
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M295,70 L300,70 L300,75 L295,75 Z"/>
+    
+    <!-- Зал №2 -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M210,70 L215,70 L215,75 L210,75 Z"/>
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M215,70 L220,70 L220,75 L215,75 Z"/>
+    
+    <!-- Зал №3 -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M130,70 L135,70 L135,75 L130,75 Z"/>
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M135,70 L140,70 L140,75 L135,75 Z"/>
+    
+    <!-- Зал №4 -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M50,70 L55,70 L55,75 L50,75 Z"/>
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M55,70 L60,70 L60,75 L55,75 Z"/>
+    
+    <!-- Зал №5 -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M130,230 L135,230 L135,235 L130,235 Z"/>
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M135,230 L140,230 L140,235 L135,235 Z"/>
+    
+    <!-- Зал №6 -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M210,230 L215,230 L215,235 L210,235 Z"/>
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M215,230 L220,230 L220,235 L215,235 Z"/>
+    
+</vector>
+

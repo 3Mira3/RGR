@@ -1,0 +1,44 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Фон -->
+    <path
+        android:fillColor="#FF90EE90"
+        android:pathData="M0,0h200v200h-200z"/>
+    
+    <!-- Зовнішня рамка -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="3"
+        android:pathData="M20,20 L180,20 L180,180 L20,180 Z"/>
+    
+    <!-- Внутрішня рамка -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:pathData="M50,50 L150,50 L150,150 L50,150 Z"/>
+    
+    <!-- Червоний прямокутник (позначає зону евакуації) -->
+    <path
+        android:fillColor="#FFFF0000"
+        android:pathData="M60,60 L140,60 L140,140 L60,140 Z"/>
+    
+    <!-- Стрілки евакуації -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M100,30 L90,50 L110,50 Z"/>
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M100,170 L90,150 L110,150 Z"/>
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M30,100 L50,90 L50,110 Z"/>
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M170,100 L150,90 L150,110 Z"/>
+</vector>
+
